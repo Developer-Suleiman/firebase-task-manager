@@ -57,3 +57,10 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Firebase setup
+
+This project does not include Firebase details. Create a project in the
+[Firebase console](https://console.firebase.google.com/), add a web app, and copy its
+settings into `src/environments/environment.ts` and `src/environments/environment.prod.ts`.
+Protect the database with Firestore security rules before using it.

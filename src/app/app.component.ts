@@ -3,10 +3,13 @@ import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
   imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  template: `
+    <main>
+      <h1>Task Manager App</h1>
+      <router-outlet></router-outlet>
+    </main>
+  `
 })
-export class AppComponent {
-  title = 'task-manager-app';
-}
+export class AppComponent {}
